@@ -51,7 +51,7 @@ MonoBehaviour:
   tickRate: 2
   TrackMovenemntTime: 2.5
   MovenmentTimeTickRate: 2.5
-  offset: 0
+  offset: 1.2
   ceiling: {x: -14, y: 60}
   floor: {x: -12, y: -65}
   Leftwall: {x: -85, y: -36}

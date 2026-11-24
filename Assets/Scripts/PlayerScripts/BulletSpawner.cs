@@ -69,7 +69,6 @@ public class BulletSpawner : MonoBehaviour
         }
     }
 
-  
     public void AddBullets()
     {
         AmmoCollection.Add(Bullet);

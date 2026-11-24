@@ -36,9 +36,9 @@ public class WaveOneBossAi : MonoBehaviour
 
    
 
-
   void Start()
     {
+        // intialising countdown stuff and animator component
         countdown = tickRate;
         TrackMovenemntTime = MovenmentTimeTickRate;
         BossAnimations = GetComponentInChildren<Animator>();
@@ -48,7 +48,7 @@ public class WaveOneBossAi : MonoBehaviour
     void Update()
     {
         MoveEnemny();
-        BossConstraints();
+        WallBoundries();
 
     }
 
@@ -98,7 +98,6 @@ public class WaveOneBossAi : MonoBehaviour
         }
 
     }
- 
 
    //Collision Detection for when the boss gets hit, flag so it checks once when the boss is hit
 void OnCollisionEnter2D(Collision2D collision)
@@ -150,23 +149,22 @@ void OnCollisionEnter2D(Collision2D collision)
         Destroy(gameObject);
     }
 
-    void BossConstraints()
-    {
-        //Clamp so the boss dosent fly off the screen
-
-        Vector3 Barrier = transform.position;
-
-        Barrier.x = Mathf.Clamp(transform.position.x,Leftwall.x + offset,Rightwall.x - offset);
-
-        Barrier.y = Mathf.Clamp(transform.position.y,floor.y + offset,ceiling.y - offset);
-
-        transform.position = Barrier;
-    }
 
     public float IncreaseBossSpeed(float speedIncrease)
     {
         speed += speedIncrease;
         return speedIncrease;
+    }
+
+    void WallBoundries()
+    {
+        Vector2 boundries = transform.position;
+
+        boundries.x = Mathf.Clamp(transform.position.x,Leftwall.x + offset,Rightwall.x - offset);
+        boundries.y = Mathf.Clamp(transform.position.y,floor.y + offset,ceiling.y - offset);
+
+
+        transform.position = boundries;
     }
 
 }

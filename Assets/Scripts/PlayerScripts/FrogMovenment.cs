@@ -15,6 +15,10 @@ public class FrogMovenment : MonoBehaviour
 
     public float offset;
 
+    public Rigidbody2D rb;
+
+    Vector2 movenment;
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -30,10 +34,26 @@ public class FrogMovenment : MonoBehaviour
     void Update()
     {
 
-        MoveFrog();
-        BoundryDetection();
+        MoveInput();
+        //BoundryDetection();
 
-       
+    }
+
+    void FixedUpdate()
+    {
+        MovePlayer();
+    }
+
+
+    void MoveInput()
+    {
+        movenment.x = Input.GetAxisRaw("Horizontal");
+        movenment.y = Input.GetAxisRaw("Vertical");
+    }
+
+    void MovePlayer()
+    {
+        rb.MovePosition(rb.position + movenment.normalized * speed * Time.fixedDeltaTime); 
     }
 
     Vector2 Movenment(Vector2 MoveDirection)
@@ -43,7 +63,6 @@ public class FrogMovenment : MonoBehaviour
     }
 
     
-
     void MoveFrog()
     {
         

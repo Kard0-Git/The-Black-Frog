@@ -240978,6 +240978,7 @@ MonoBehaviour:
   ceiling: {fileID: 304831598}
   floor: {fileID: 2024571383}
   offset: 1
+  rb: {fileID: 805797435}
 --- !u!4 &805797433
 Transform:
   m_ObjectHideFlags: 0
@@ -241066,7 +241067,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 7
+  m_Constraints: 4
 --- !u!1 &820251055
 GameObject:
   m_ObjectHideFlags: 0

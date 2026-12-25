@@ -72,6 +72,10 @@ PrefabInstance:
       propertyPath: m_Offset.y
       value: 0.01021269
       objectReference: {fileID: 0}
+    - target: {fileID: 7187267565996092784, guid: db89ce61f51f5774c967878991cefc50, type: 3}
+      propertyPath: m_IsTrigger
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8486222589473895290, guid: db89ce61f51f5774c967878991cefc50, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -144,4 +148,4 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 7
+  m_Constraints: 4

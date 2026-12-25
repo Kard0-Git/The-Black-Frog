@@ -7,16 +7,11 @@ using UnityEngine;
 
 public class ToungeLineRenderer : MonoBehaviour
 {
-
     LineRenderer lr;
-
     public float LineDeletionTime;
     AmmoBehavior ammoBehavior;
-
     BulletSpawner bulletSpawner;
-
     GameTextHandler ammoText;
-
 
     Vector3 point;
 
@@ -54,7 +49,6 @@ public class ToungeLineRenderer : MonoBehaviour
         }
 
         Destroy(gameObject,LineDeletionTime);
-
         
     }
 
@@ -72,10 +66,7 @@ public class ToungeLineRenderer : MonoBehaviour
         ammoText.UpdateAmmo();
         FindAnyObjectByType<AudioManager>().PlaySounds("AmmoPickup");
 
-
         }
-
-     
 }
 
 }

@@ -7,7 +7,7 @@ public class CameraFollow : MonoBehaviour
    public Transform target;
    Vector3 Velocity = Vector3.zero;
 
-    void Update()
+    void LateUpdate()
     {
        CameraFollowPlayer();
     }

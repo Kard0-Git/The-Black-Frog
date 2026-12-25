@@ -1810,7 +1810,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e755dc08a1207dc42b926aeecc0e6f12, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BulletSpawner
-  cooldown: 0.3
+  cooldown: 0.5
   lastShotFired: 0
   Bullet: {fileID: 3395393088645163873, guid: a3c4d6dcce632064c884518917ae0ddb, type: 3}
   AmmoCollection: []
@@ -241064,7 +241064,7 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
